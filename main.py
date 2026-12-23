@@ -3,7 +3,7 @@ from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pathlib import Path
 
-from .reddit import RedditError, subreddit_posts, search_posts, post_comments
+from reddit import RedditError, subreddit_posts, search_posts, post_comments
 
 ROOT = Path(__file__).resolve().parent
 app = FastAPI(title="Reddix", version="1.0.0", docs_url=None, redoc_url=None)
